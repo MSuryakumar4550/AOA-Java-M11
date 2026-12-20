@@ -5,7 +5,7 @@
 20/12/2026
 
 ## AIM:
-To write a Java program to find the median of two sorted arrays nums1 and nums2 of sizes m and n respectively, using the Divide and Conquer approach with an overall time complexity of O(log(m+n)).
+To write a Java program to find the median of two sorted arrays nums1 and nums2 of sizes m and n respectively, using the Divide and Conquer approach. The overall time complexity should be O(log(m+n)).
 
 ## Algorithm
 1. Start the program and read the sizes and elements of the two sorted arrays.
@@ -101,7 +101,6 @@ public class Main {
 ```
 
 ## Output:
-
 ```text
 Input:
 2
@@ -113,3 +112,5 @@ Output:
 2.5
 ```
 
+## Result:
+The Java program was successfully executed to find the median of two sorted arrays using the Divide and Conquer approach, and the expected output was verified.
